@@ -429,6 +429,11 @@ ul li {
 	color: #1976d2;
 }
 
+/* Hatzhold link stays blue; hover only draws the underline */
+.hatzhold .link a, .hatzhold .link a:visited, .hatzhold .link a:hover, .hatzhold .link a:active {
+	color: #1976d2;
+}
+
 .link a.before:before, .link a.after:after {
     content: "";
     transition: .6s all ease;
